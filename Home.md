@@ -1,1 +1,1 @@
-Welcome to the AnsibleUA wiki!
+Welcome to the AnsibleUA!
